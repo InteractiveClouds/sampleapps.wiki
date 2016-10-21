@@ -10,7 +10,7 @@ Sampleapps repository using as sample storage for studio.You can create a view v
 7) At <you_folder_name>/resources/<image_file_with_name_of_view><br>
 8) At <you_folder_name>/thumbnail/<image_file_with_name_of_view><br>
 9) Then you have to edit file <you_folder_name>/config.json at put following content:<br>
-`<pre>
+<pre>
  {
   "title": "Sample name", // You can set whatever you want
   "description": "Sample description", // You can set whatever you want
@@ -18,4 +18,4 @@ Sampleapps repository using as sample storage for studio.You can create a view v
   "documentation": "http://www.interactive-clouds.com/documentation/samples/imageSamples.html" // path to doc
 }
 </pre>
-`
+
