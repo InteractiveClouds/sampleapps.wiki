@@ -17,5 +17,6 @@ Sampleapps repository using as sample storage for studio.You can create a view v
   "thumbnail": "/images/sampleapps/"image_file_with_name_of_view"", // Just put your image name here
   "documentation": "http://www.interactive-clouds.com/documentation/samples/sampleName.html" // path to doc
 }
-</pre>
+</pre><br>
+10) Finally you should to add your image file to: "you_dfx_studio_folder"/src/images/sampleapps/"<your_image_file>". Then grunt build and that's all.
 
