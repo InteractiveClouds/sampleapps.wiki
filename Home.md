@@ -1,4 +1,4 @@
-# DreamFace Sampleapps repository
+## DreamFace Sampleapps Repository
 
 This repository contains all sample views who can be imported into any DreamFace application using the _studio HomePage -> Help -> Play with samples_ option provided by the DreamFace Studio. Creating a sample App is a simple step-by-step process:
 
