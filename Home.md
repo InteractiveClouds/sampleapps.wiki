@@ -7,8 +7,7 @@ This repository contains all sample views who can be imported into any DreamFace
 > git clone git@github.com:InteractiveClouds/sampleapps.git
 
 2. Go to directory with sampleapps/gcontrols and create there folder with name of your view
-
-*Important! Name of folder should be the same as yours view name is*
+_*Important!* The name of the folder must be the same as your view name_
 
 3. Create the following structure of folders and files:
 * "your_folder_name"/view/source.json -> *copy in this file the view source*
