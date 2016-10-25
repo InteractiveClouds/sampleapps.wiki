@@ -1,20 +1,23 @@
-## DreamFace Sampleapps Repository
+## DreamFace SampleApps
 
-This repository contains all sample views who can be imported into any DreamFace application using the _studio HomePage -> Help -> Play with samples_ option provided by the DreamFace Studio. Creating a sample App is a simple step-by-step process:
+This repository contains all sample views who can be imported into any DreamFace application using the _studio HomePage -> Help -> Play with samples_ option provided by the DreamFace Studio. Converting one of your existing DreamFace View in a sample App available for all developers is a simple step-by-step process:
 
 
 1. Git clone the gitHub "sampleapps" repository. For example with the command
 > git clone git@github.com:InteractiveClouds/sampleapps.git
 
-2. Go to directory with sampleapps data and create there folder with name of you view in directory gcontrols
-<b>Important! Name of folder should be the same as yours view name is</b><br>
-3) You should to create exactly the same folder structure as in previous examples. But with empty files (or you can copy files and edit then).<br>
-4) At "your_folder_name"/view/script.js copy yours view script<br>
-5) At "your_folder_name"/view/source.json copy yours view source<br>
-6) At "your_folder_name"/view/styles.css copy yours view css<br>
-7) At "your_folder_name"/resources/"image_file_with_name_of_view"<br>
-8) At "your_folder_name">/thumbnail/"image_file_with_name_of_view"<br>
-9) Then you have to edit file "you_folder_name"/config.json at put following content:<br>
+2. Go to directory with sampleapps/gcontrols and create there folder with name of your view
+
+*Important! Name of folder should be the same as yours view name is*
+
+3. Create the following structure of folders and files:
+* "your_folder_name"/view/source.json -> *copy in this file the view source*
+* "your_folder_name"/view/script.js -> *copy in this file the view script*
+* "your_folder_name"/view/styles.css -> *copy in this file the view style*
+* "your_folder_name"/resources/-> *copy in this directory all view resources (images, custom js files, ...)*
+* "your_folder_name">/thumbnail/"image_url"
+
+4. Then you have to edit file "you_folder_name"/config.json at put following content:<br>
 <pre>
  {
   "title": "Sample name", // You can set whatever you want
